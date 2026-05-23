@@ -1,1 +1,5 @@
-
+let display = GAME_ZIP64.createZIP64Display()
+display.setBrightness(10)
+display.clear()
+display.setMatrixColor(2, 2, GAME_ZIP64.colors(ZipLedColors.Red))
+display.show()
