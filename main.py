@@ -1,0 +1,5 @@
+display = GAME_ZIP64.create_zip64_display()
+display.set_brightness(10)
+display.clear()
+display.set_matrix_color(2, 2, GAME_ZIP64.colors(ZipLedColors.RED))
+display.show()
